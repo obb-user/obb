@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "obb"
+version = "1.0.0"
+description = "obb - High-Performance Python Bot Automation & Computer Vision Library"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "mss>=10.0.0",
+    "opencv-python>=4.8.0",
+    "numpy>=1.24.0",
+    "pynput>=1.8.0",
+    "pygetwindow>=0.0.9",
+    "pillow>=10.0.0",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: Microsoft :: Windows",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["obb*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
