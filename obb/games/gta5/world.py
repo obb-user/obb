@@ -90,7 +90,8 @@ class World:
             return []
 
         limit = min(max_items, 4000)
-        px, py, pz = self.player.x, self.player.y, self.player.z
+        ped_pos = self.player.ped_pos
+        px, py, pz = ped_pos.x, ped_pos.y, ped_pos.z
 
         # Read array buffer (up to limit * 16 to cover both 8-byte and 16-byte steps)
         buf_size = limit * 16

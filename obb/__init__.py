@@ -3,7 +3,7 @@ obb - High-Performance Python Bot & Automation Library.
 High-precision screen capture, computer vision, native input and structured bot framework.
 """
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 from .bot import Bot, background, every
 from .games import Game
